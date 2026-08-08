@@ -1,0 +1,40 @@
+{
+  "description": "Five known questions with the answer the corpus supports and the source that should be cited. Used to check the chatbot still answers correctly after any change to chunking, prompt, retrieval or model.",
+  "questions": [
+    {
+      "id": "Q1",
+      "question": "How many days of annual leave does a full-time employee get?",
+      "expected_answer_contains": ["25"],
+      "expected_source": "hr_policy.pdf",
+      "expected_section": "Leave §4 — Annual Leave"
+    },
+    {
+      "id": "Q2",
+      "question": "What should I do if my company laptop is stolen?",
+      "expected_answer_contains": ["4 hours", "IT service desk"],
+      "expected_source": "it_security_policy.pdf",
+      "expected_section": "IT Security §3 — Lost or Stolen Devices"
+    },
+    {
+      "id": "Q3",
+      "question": "How much notice do I need to give before taking parental leave?",
+      "expected_answer_contains": ["15 weeks"],
+      "expected_source": "hr_policy.pdf",
+      "expected_section": "Leave §7 — Parental Leave"
+    },
+    {
+      "id": "Q4",
+      "question": "What is the mileage reimbursement rate for using my own car?",
+      "expected_answer_contains": ["45", "10,000"],
+      "expected_source": "expenses_policy.pdf",
+      "expected_section": "Expenses §5 — Travel and Subsistence"
+    },
+    {
+      "id": "Q5",
+      "question": "How many days a week can I work from home?",
+      "expected_answer_contains": ["3 days"],
+      "expected_source": "remote_work_policy.pdf",
+      "expected_section": "Remote Work §1 — Eligibility and Expectations"
+    }
+  ]
+}

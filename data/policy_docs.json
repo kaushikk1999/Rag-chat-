@@ -1,0 +1,58 @@
+[
+  {
+    "source": "hr_policy.pdf",
+    "section": "Leave §4 — Annual Leave",
+    "updated": "2026-01",
+    "audience": "UK staff",
+    "text": "All full-time staff accrue 25 days of annual leave per calendar year, in addition to the 8 UK public holidays. Leave accrues monthly at a rate of just over 2 days per month, and staff who joined partway through the year receive a pro-rated allowance calculated from their start date. Part-time staff receive leave on a pro-rated basis according to their contracted hours. Employees with 1 or more years of continuous service receive an additional day of leave for each full year worked, up to a maximum of 30 days per year. Unused leave may be carried over into the following year up to a maximum of 5 days, and any leave beyond that cap is forfeited unless carry-over was pre-approved by a line manager in writing. Leave requests should be submitted at least 2 weeks in advance through the HR portal, and managers should respond within 5 working days."
+  },
+  {
+    "source": "hr_policy.pdf",
+    "section": "Leave §5 — Sick Leave",
+    "updated": "2026-01",
+    "audience": "UK staff",
+    "text": "Employees who are unwell should notify their line manager before their normal start time on the first day of absence. For absences of up to 7 calendar days, no medical certificate is required — a self-certification form must be completed on return to work. For absences longer than 7 calendar days, a fit note from a GP is required and should be submitted to HR as soon as it is available. Statutory Sick Pay applies from the fourth consecutive day of absence, in line with current UK government thresholds, and the company tops this up to full salary for the first 20 working days of sickness absence in any rolling 12-month period."
+  },
+  {
+    "source": "hr_policy.pdf",
+    "section": "Leave §7 — Parental Leave",
+    "updated": "2025-11",
+    "audience": "UK staff",
+    "text": "Employees who have completed at least 26 weeks of continuous service by the 15th week before their expected week of childbirth are eligible for the company's enhanced parental leave scheme. This provides 16 weeks at full pay, followed by a further 10 weeks at Statutory Maternity or Paternity Pay rates, for the primary caregiver. Staff intending to take parental leave should notify their manager and HR at least 15 weeks before the expected date, and a return-to-work date should be confirmed at least 8 weeks in advance so cover can be arranged. Keeping-in-touch days (up to 10) may be used during leave without affecting statutory pay entitlements."
+  },
+  {
+    "source": "expenses_policy.pdf",
+    "section": "Expenses §2 — Claiming a Reimbursement",
+    "updated": "2026-02",
+    "audience": "all staff",
+    "text": "Business expenses should be submitted through the finance portal within 30 days of the expense being incurred; claims submitted after 60 days will not normally be reimbursed. Every claim requires an itemised receipt — a card statement alone is not sufficient evidence. Claims under £25 do not require pre-approval, but any single expense above £25, or any claim expected to total more than £150 in a calendar month, requires prior written approval from a line manager before the expense is incurred. Reimbursements are processed within 10 working days of a claim being approved and are paid alongside the next available payroll run."
+  },
+  {
+    "source": "expenses_policy.pdf",
+    "section": "Expenses §5 — Travel and Subsistence",
+    "updated": "2026-02",
+    "audience": "all staff",
+    "text": "Standard class rail travel should be booked at least 7 days in advance where possible to secure the best fare; first class travel requires director-level approval. Mileage for personal vehicle use on company business is reimbursed at 45 pence per mile for the first 10,000 miles in a tax year, dropping to 25 pence per mile thereafter, in line with HMRC's approved mileage rates. A daily subsistence allowance of £30 applies for trips requiring an overnight stay, covering meals not otherwise provided. International travel of any kind requires manager sign-off at least 2 weeks before departure."
+  },
+  {
+    "source": "remote_work_policy.pdf",
+    "section": "Remote Work §1 — Eligibility and Expectations",
+    "updated": "2025-09",
+    "audience": "all staff",
+    "text": "Staff whose roles do not require regular on-site presence may work remotely up to 3 days per week, subject to manager agreement recorded in the HR system. Remote work arrangements are reviewed every 6 months and may be adjusted if business needs change or if performance concerns arise. Employees working remotely are expected to be reachable during core hours of 10:00 to 16:00 UK time and to attend all scheduled meetings with camera on unless otherwise agreed. A one-off allowance of £250 is available to set up a home workspace, claimed through the standard expenses process. Employees working from a location outside the UK for more than 20 working days in a calendar year must notify HR in advance."
+  },
+  {
+    "source": "it_security_policy.pdf",
+    "section": "IT Security §3 — Lost or Stolen Devices",
+    "updated": "2026-03",
+    "audience": "all staff",
+    "text": "If a company laptop, phone, or other device is lost or stolen, the employee must report it to the IT service desk within 4 hours of discovering the loss, and to the police if theft is suspected, obtaining a crime reference number where possible. IT will remotely lock and, where feasible, wipe the device as soon as it is reported. Employees should also change the password for any personal accounts that were logged in on the device. A replacement device will typically be issued within 3 working days for UK-based staff. All company devices are encrypted by default and enrolled in mobile device management, which is what makes the remote wipe possible."
+  },
+  {
+    "source": "it_security_policy.pdf",
+    "section": "IT Security §6 — Passwords and Multi-Factor Authentication",
+    "updated": "2026-03",
+    "audience": "all staff",
+    "text": "All company accounts must use multi-factor authentication where it is available, and staff are required to enrol a second factor (authenticator app or hardware key) within their first week. Passwords must be at least 12 characters, unique to each system, and should not be reused across personal and company accounts. The company provides a password manager licence to every employee. Suspected phishing emails should be reported using the 'Report Phishing' button in the email client rather than being forwarded, deleted, or replied to. Accounts showing signs of compromise are suspended automatically pending investigation."
+  }
+]
